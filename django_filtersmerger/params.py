@@ -34,7 +34,7 @@ class RequestFilterParams:
 
         # legacy webgis is sending 'filter' param in json body or as param
         if (
-            not data_str and self.request.body and request.META.get("HTTP_X_REQUESTED_WITH") == "XMLHttpRequest"
+            not data_str and request.META.get("HTTP_X_REQUESTED_WITH") == "XMLHttpRequest" and self.request.body
         ):  # self.request.is_ajax():
             data_str = self.request.body.decode()
 
@@ -51,7 +51,8 @@ class RequestFilterParams:
         if name in self.request.POST:
             return self.request.POST.get(name)
 
-        if self.data:
+        # only a JSON object carries named params
+        if isinstance(self.data, dict):
             return self.data.get(name)
 
         return None
