@@ -73,11 +73,3 @@ class RequestFilter:
 
     def get_params(self):
         return self._params
-
-    # Note that more filters may share the same param
-    # def get_params(self):
-    #     """
-    #     Get list of request parameter names consumed by this filter. Used to check conflicts of param names.
-    #     :return:
-    #     """
-    #     return []
