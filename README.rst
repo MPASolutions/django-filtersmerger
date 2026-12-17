@@ -5,6 +5,10 @@ Django Filtersmerger
     :target: https://badge.fury.io/py/django-filtersmerger
     :alt: Version
 
+.. image:: https://readthedocs.org/projects/django-filtersmerger/badge/?version=latest
+    :target: https://django-filtersmerger.readthedocs.io/en/latest/
+    :alt: Documentation
+
 .. image:: https://img.shields.io/github/issues/MPASolutions/django-filtersmerger.svg
     :target: https://github.com/MPASolutions/django-filtersmerger/issues
     :alt: Issues
@@ -16,6 +20,12 @@ Django Filtersmerger
 .. image:: https://img.shields.io/badge/license-GPLv3-blue.svg
     :target: https://github.com/MPASolutions/django-filtersmerger/blob/main/LICENSE
     :alt: License
+
+
+Documentation
+-------------
+
+The full documentation is at https://django-filtersmerger.readthedocs.io.
 
 
 Quickstart
