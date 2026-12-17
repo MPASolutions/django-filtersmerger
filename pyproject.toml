@@ -1,23 +1,30 @@
 [build-system]
-requires = ["setuptools>=61.0.0", "wheel"]
+requires = ["setuptools>=77.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-filtersmerger"
 dynamic = ["version"]
-description = ""
+description = "Merge and apply request-driven queryset filters from a configurable list of filter classes."
 authors = [
-    {name = "MPA Solutions", email = "info@mpasol.it"},
+    {name = "MPA Solutions soc. coop.", email = "info@mpasol.it"},
+    {name = "Enogis srl", email = "info@enogis.it"},
+    {name = "Arwa", email = "a.regolini@arwa.it"},
 ]
-license = {text = "GNU GPLv3 License"}
-readme = "README.rst"
+maintainers = [
+    {name = "Alessio Bazzanella", email = "bazzanella@mpasol.it"},
+    {name = "Alessandro Regolini", email = "a.regolini@arwa.it"},
+]
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+readme = {file = "README.rst", content-type = "text/x-rst"}
 requires-python = ">=3.12"
 classifiers = [
     "Environment :: Web Environment",
     "Framework :: Django",
     "Framework :: Django :: 6.0",
+    "Framework :: Django :: 6.1",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3.12",
@@ -39,6 +46,7 @@ dev = [
 
 [project.urls]
 Homepage = "https://github.com/MPASolutions/django-filtersmerger"
+Changelog = "https://github.com/MPASolutions/django-filtersmerger/blob/main/CHANGELOG.rst"
 
 [tool.setuptools]
 include-package-data = true

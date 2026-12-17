@@ -1,17 +1,18 @@
 Credits
 =======
 
-This package was developed by MPA Solutions
+This package was developed by MPA Solutions soc. coop., Enogis srl and Arwa
 
 Development Lead
 ----------------
 
-* Alessandro Regolini <alessandro@regolini.it>
 * Alessio Bazzanella <bazzanella@mpasol.it>
+* Alessandro Regolini <a.regolini@arwa.it>
 * Kristjan Gjika <kristjan.gjika@enogis.it>
 * Radim Blazek <radim.blazek@gmail.com>
 
 Contributors
 ------------
 
-None yet. Why not be the first?
+* Paolo Brunetti
+* Leonardo Perathoner
