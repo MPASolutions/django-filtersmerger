@@ -46,6 +46,7 @@ dev = [
 
 [project.urls]
 Homepage = "https://github.com/MPASolutions/django-filtersmerger"
+Documentation = "https://django-filtersmerger.readthedocs.io"
 Changelog = "https://github.com/MPASolutions/django-filtersmerger/blob/main/CHANGELOG.rst"
 
 [tool.setuptools]
